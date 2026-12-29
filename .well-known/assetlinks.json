@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.damiendussaux_eng.quizozio",
+    "sha256_cert_fingerprints": ["14:8A:96:FC:45:41:2D:C2:6C:84:AD:D8:2E:19:16:AC:7F:E3:6C:F1:AE:4C:34:1D:45:56:B5:4F:01:B0:86:80"]
+  }
+}]
