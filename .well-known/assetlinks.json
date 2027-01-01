@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.damiendussaux_eng.quizozio",
-    "sha256_cert_fingerprints": ["14:8A:96:FC:45:41:2D:C2:6C:84:AD:D8:2E:19:16:AC:7F:E3:6C:F1:AE:4C:34:1D:45:56:B5:4F:01:B0:86:80"]
+    "sha256_cert_fingerprints": [
+      "14:8A:96:FC:45:41:2D:C2:6C:84:AD:D8:2E:19:16:AC:7F:E3:6C:F1:AE:4C:34:1D:45:56:B5:4F:01:B0:86:80",
+      "D6:18:FF:09:D9:BC:31:6F:36:89:BF:F5:92:FB:4D:46:CA:5C:09:5E:D1:24:29:A6:70:59:67:F6:74:CF:0D:8B"
+    ]
   }
 }]
